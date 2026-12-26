@@ -1,0 +1,6 @@
+{
+  "name": "Baby AI",
+  "description": "Personal AI voice assistant inspired by JARVIS with Gemini AI, voice input and TTS, Hindi and English support, chat history, and sci-fi dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
